@@ -232,7 +232,7 @@ const bloqueiaComDominio = (f, m) => (COM_DOMINIO ? mal(f, m) : aviso(f, `${m} �
   ]) {
     if (!termos.includes(pedaco)) mal('/termos/index.html', `a identificação do prestador não indica a ${o} (DL 7/2004 art. 10.º)`);
   }
-  if (!/correio electr[óo]nico/i.test(termos)) mal('/termos/index.html', 'a identificação do prestador não indica o correio electrónico (DL 7/2004 art. 10.º)');
+  if (!/correio elec?tr[óo]nico/i.test(termos)) mal('/termos/index.html', 'a identificação do prestador não indica o correio electrónico (DL 7/2004 art. 10.º)');
 
   /* A GUARDA DA IDENTIFICAÇÃO (auditoria legal de out 2026): a de cima confere
      que a página tem a secção; esta, que o que lá está é verdade. Não aceita

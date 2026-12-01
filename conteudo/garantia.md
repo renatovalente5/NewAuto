@@ -5,7 +5,7 @@ descricao: Garantia legal de conformidade de 3 anos nas viaturas usadas vendidas
 
 # Garantia e pós-venda
 
-_Última actualização: 22 de outubro de 2026_
+_Última atualização: 22 de outubro de 2026_
 
 ## Garantia legal de conformidade: 3 anos
 
@@ -36,10 +36,10 @@ Os automóveis são bens móveis sujeitos a registo. Nos termos do **artigo 21.�
 
 A garantia legal cobre faltas de conformidade — não cobre o desgaste normal de uma viatura usada nem os consumíveis. Filtros, pastilhas, pneus, óleos e escovas gastam-se com o uso e substituem-se na manutenção corrente.
 
-O estado de cada viatura é mostrado e explicado antes da compra. Uma viatura usada tem uso, e é isso que o preço reflecte.
+O estado de cada viatura é mostrado e explicado antes da compra. Uma viatura usada tem uso, e é isso que o preço reflete.
 
 ## Se alguma coisa correr mal
 
 Ligue-nos primeiro: **{{telefone}}** {{nota_chamada}}. Quase tudo se resolve com um telefonema e uma marcação.
 
-Se preferir formalizar, tem à disposição o [Livro de Reclamações electrónico](https://www.livroreclamacoes.pt/inicio) e as vias descritas na página de [resolução de litígios](../resolucao-de-litigios/).
+Se preferir formalizar, tem à disposição o [Livro de Reclamações eletrónico](https://www.livroreclamacoes.pt/inicio) e as vias descritas na página de [resolução de litígios](../resolucao-de-litigios/).

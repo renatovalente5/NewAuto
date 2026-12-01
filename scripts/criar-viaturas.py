@@ -56,7 +56,7 @@ VIATURAS = [
          matricula='XX-00-XX', destaque=True,
          equipamento=['Painel de instrumentos digital', 'Navegação', 'Ar condicionado automático',
                       'Sensores de estacionamento traseiros', 'Cruise control', 'Faróis LED'],
-         descricao='A geração actual do Série 1, com o painel de instrumentos digital e o '
+         descricao='A geração atual do Série 1, com o painel de instrumentos digital e o '
                    'ecrã central da BMW. Cinco portas e bagageira com rede de carga.',
          fotos=fotos('709864176_122288369444191273_2297375480982318602', '709737356_122288369486191273_5529197881392270215',
                      '709013885_122288372336191273_4019765799664273984', '709101615_122288372474191273_564864883599668804',
@@ -131,9 +131,9 @@ VIATURAS = [
          origem='Importado', revisoes=True, combustivel='Gasóleo', caixa='Manual',
          cv=120, cc=1560, segmento='Carrinha', portas=5, lugares=5, cor='Azul Encre',
          matricula='XX-00-XX', destaque=True,
-         equipamento=['Tecto panorâmico', 'Navegação', 'Climatização automática',
+         equipamento=['Teto panorâmico', 'Navegação', 'Climatização automática',
                       'Sensores de estacionamento', 'Cruise control', 'Jantes de liga leve'],
-         descricao='Carrinha grande de estrada, com tecto panorâmico em vidro. '
+         descricao='Carrinha grande de estrada, com teto panorâmico em vidro. '
                    'Muito espaço atrás e na bagageira.',
          fotos=fotos('754046446_17910684570442544_9091127544984752621', '752169308_17910684615442544_4273095996496342051',
                      '753247486_17910684552442544_1406395069356738915', '753125291_17910684582442544_8453532670577515467',
@@ -189,9 +189,9 @@ VIATURAS = [
          origem='Importado', revisoes=False, combustivel='Gasóleo', caixa='Automática',
          cv=112, cc=1560, segmento='Monovolume', portas=5, lugares=7, cor='Azul claro metalizado',
          matricula='XX-00-XX', destaque=False,
-         equipamento=['7 lugares', 'Tecto panorâmico', 'Patilhas no volante', 'Sensores de estacionamento',
+         equipamento=['7 lugares', 'Teto panorâmico', 'Patilhas no volante', 'Sensores de estacionamento',
                       'Sensor de chuva e luz', 'Ar condicionado automático'],
-         descricao='Monovolume de sete lugares com tecto panorâmico e caixa pilotada com '
+         descricao='Monovolume de sete lugares com teto panorâmico e caixa pilotada com '
                    'patilhas no volante. A terceira fila rebate no chão da mala.',
          fotos=fotos('643025592_17888924583442544_5354552966058655944', '641301676_17888924586442544_5003074949746902847',
                      '641466624_17888924607442544_7425305805960237853', '642593185_17888924637442544_7776676973570332403',

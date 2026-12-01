@@ -5,21 +5,21 @@ descricao: Que dados a NewAuto trata quando o contacta, com que fundamento, dura
 
 # Política de privacidade
 
-_Última actualização: 22 de outubro de 2026_
+_Última atualização: 22 de outubro de 2026_
 
 ## Quem trata os seus dados
 
 O responsável pelo tratamento é a **{{empresa}}**, NIF {{nif}}, com estabelecimento em {{morada}}.
 
-Pode contactar-nos pelo telefone **{{telefone}}** {{nota_chamada}} ou pelo correio electrónico {{email}}.
+Pode contactar-nos pelo telefone **{{telefone}}** {{nota_chamada}} ou pelo correio eletrónico {{email}}.
 
-Não temos encarregado de protecção de dados, por não estarmos abrangidos por essa obrigação.
+Não temos encarregado de proteção de dados, por não estarmos abrangidos por essa obrigação.
 
 ## Quando visita o sítio
 
 Não usamos análise de tráfego, não temos publicidade, não integramos redes sociais e não carregamos tipos de letra nem outros recursos de terceiros. Navegar por aqui não deixa dados connosco.
 
-**Não instalamos cookies.** A única excepção é o **mapa do Google**, na página inicial e na de contactos: só carrega se o autorizar e, nesse caso, o Google (Google Ireland Ltd.) recebe o seu endereço IP e pode gravar cookies no seu aparelho. Pode retirar a autorização quando quiser, em «Deixar de carregar o mapa» ou em «Preferências de cookies», no fim de cada página. Ver a página [Cookies](../cookies/).
+**Não instalamos cookies.** A única exceção é o **mapa do Google**, na página inicial e na de contactos: só carrega se o autorizar e, nesse caso, o Google (Google Ireland Ltd.) recebe o seu endereço IP e pode gravar cookies no seu aparelho. Pode retirar a autorização quando quiser, em «Deixar de carregar o mapa» ou em «Preferências de cookies», no fim de cada página. Ver a página [Cookies](../cookies/).
 
 ## Os dois formulários da página inicial
 
@@ -33,14 +33,14 @@ Se nos telefonar, escrever ou mandar mensagem por WhatsApp, ficamos com os dados
 
 A base legal é a **execução de diligências pré-contratuais a seu pedido**, nos termos do artigo 6.º, n.º 1, alínea b) do RGPD.
 
-Se comprar uma viatura, tratamos os dados necessários ao contrato, ao registo de propriedade, à facturação e à garantia. A base legal é a execução do contrato e o cumprimento de obrigações legais.
+Se comprar uma viatura, tratamos os dados necessários ao contrato, ao registo de propriedade, à faturação e à garantia. A base legal é a execução do contrato e o cumprimento de obrigações legais.
 
 O **WhatsApp** é um serviço da Meta. Se optar por falar connosco por aí, a conversa passa pelos servidores dela e aplicam-se as políticas da Meta. Tem sempre a alternativa do telefone.
 
 ## Durante quanto tempo
 
 - Contactos que não deram origem a compra: até 1 ano.
-- Documentos de venda e facturação: 10 anos, por imposição fiscal.
+- Documentos de venda e faturação: 10 anos, por imposição fiscal.
 - Documentação de garantia: durante o prazo de garantia e mais 3 anos.
 
 ## A quem comunicamos
@@ -55,9 +55,9 @@ Além destes, há os serviços de que o sítio e os nossos canais dependem, e qu
 
 ## Os seus direitos
 
-Pode pedir-nos o acesso aos seus dados, a rectificação, o apagamento, a limitação do tratamento, a portabilidade, e opor-se ao tratamento. Basta contactar-nos pelos meios acima.
+Pode pedir-nos o acesso aos seus dados, a retificação, o apagamento, a limitação do tratamento, a portabilidade, e opor-se ao tratamento. Basta contactar-nos pelos meios acima.
 
-Se entender que os seus dados não estão a ser tratados correctamente, pode reclamar junto da **Comissão Nacional de Protecção de Dados** — [www.cnpd.pt](https://www.cnpd.pt).
+Se entender que os seus dados não estão a ser tratados corretamente, pode reclamar junto da **Comissão Nacional de Proteção de Dados** — [www.cnpd.pt](https://www.cnpd.pt).
 
 ## Alojamento
 

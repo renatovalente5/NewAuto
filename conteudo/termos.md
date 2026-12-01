@@ -5,7 +5,7 @@ descricao: Condições de utilização do sítio da NewAuto, identificação do 
 
 # Termos e condições
 
-_Última actualização: 13 de agosto de 2026_
+_Última atualização: 13 de agosto de 2026_
 
 ## Identificação do prestador
 
@@ -13,9 +13,9 @@ _Última actualização: 13 de agosto de 2026_
 - **Endereço:** {{morada}}, concelho de {{concelho}}
 - **NIF:** {{nif}}{{sociedade}}
 - **Telefone:** {{telefone}} {{nota_chamada}}
-- **Correio electrónico:** {{email}}
+- **Correio eletrónico:** {{email}}
 
-Esta informação é prestada nos termos do artigo 10.º do **Decreto-Lei n.º 7/2004**, de 7 de janeiro, que regula o comércio electrónico, e está acessível a partir do rodapé de todas as páginas deste sítio.
+Esta informação é prestada nos termos do artigo 10.º do **Decreto-Lei n.º 7/2004**, de 7 de janeiro, que regula o comércio eletrónico, e está acessível a partir do rodapé de todas as páginas deste sítio.
 
 ## A informação sobre as viaturas
 
@@ -23,7 +23,7 @@ Este sítio é uma **montra**. Não é uma loja: não há aqui carrinho de compr
 
 As informações sobre as viaturas — preço, quilómetros, ano, equipamento — **têm natureza informativa e não constituem proposta contratual**. A venda é feita nas nossas instalações, onde todos os elementos podem ser confirmados presencialmente e onde é entregue o documento previsto no **Decreto-Lei n.º 74/93**.
 
-Fazemos o possível por manter o stock actualizado, mas uma viatura pode ser vendida ou reservada entre a última actualização e a sua visita. Confirme por telefone antes de se deslocar.
+Fazemos o possível por manter o stock atualizado, mas uma viatura pode ser vendida ou reservada entre a última atualização e a sua visita. Confirme por telefone antes de se deslocar.
 
 ## Preços
 
@@ -41,4 +41,4 @@ As fotografias, os textos e a marca deste sítio são da NewAuto.
 
 ## Reclamações
 
-Ver a página de [resolução de litígios](../resolucao-de-litigios/) e o [Livro de Reclamações electrónico](https://www.livroreclamacoes.pt/inicio). A entidade competente para apreciar a reclamação é a **ASAE — Autoridade de Segurança Alimentar e Económica**.
+Ver a página de [resolução de litígios](../resolucao-de-litigios/) e o [Livro de Reclamações eletrónico](https://www.livroreclamacoes.pt/inicio). A entidade competente para apreciar a reclamação é a **ASAE — Autoridade de Segurança Alimentar e Económica**.

@@ -5,7 +5,7 @@ descricao: Como reclamar da NewAuto e a que entidade de resolução alternativa 
 
 # Resolução de litígios
 
-_Última actualização: 13 de agosto de 2026_
+_Última atualização: 13 de agosto de 2026_
 
 ## Fale connosco primeiro
 
@@ -13,7 +13,7 @@ Quase tudo se resolve com um telefonema. Ligue **{{telefone}}** {{nota_chamada}}
 
 ## Livro de Reclamações
 
-Pode apresentar reclamação no **Livro de Reclamações electrónico**, em [livroreclamacoes.pt](https://www.livroreclamacoes.pt/inicio).
+Pode apresentar reclamação no **Livro de Reclamações eletrónico**, em [livroreclamacoes.pt](https://www.livroreclamacoes.pt/inicio).
 
 A entidade competente para apreciar a reclamação é a **ASAE — Autoridade de Segurança Alimentar e Económica**.
 
@@ -27,4 +27,4 @@ Mais informação sobre resolução alternativa de litígios de consumo no Porta
 
 ## Sobre a plataforma europeia de resolução de litígios em linha
 
-Muitos sítios ainda remetem para a plataforma ODR da Comissão Europeia. **Essa plataforma foi desactivada em 20 de julho de 2025** pelo Regulamento (UE) 2024/3228 e deixou de aceitar reclamações, pelo que não a indicamos aqui — um link para lá seria mandar o consumidor a um sítio que já não existe.
+Muitos sítios ainda remetem para a plataforma ODR da Comissão Europeia. **Essa plataforma foi desativada em 20 de julho de 2025** pelo Regulamento (UE) 2024/3228 e deixou de aceitar reclamações, pelo que não a indicamos aqui — um link para lá seria mandar o consumidor a um sítio que já não existe.

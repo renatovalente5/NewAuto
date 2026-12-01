@@ -1,11 +1,11 @@
 ---
 titulo: Cookies
-descricao: Este sítio não instala cookies. O que isso quer dizer, e a única excepção — o mapa do Google.
+descricao: Este sítio não instala cookies. O que isso quer dizer, e a única exceção — o mapa do Google.
 ---
 
 # Cookies
 
-_Última actualização: 22 de outubro de 2026_
+_Última atualização: 22 de outubro de 2026_
 
 ## Este sítio não instala cookies
 
@@ -19,7 +19,7 @@ Porque preferimos dizê-lo do que deixar a dúvida. O aviso que aparece na prime
 
 A sua escolha fica guardada no *armazenamento local* do seu próprio navegador, com a chave `na:aviso`. Não é um cookie, nunca é enviada para nós nem para ninguém, e serve apenas para não lhe voltarmos a mostrar o aviso.
 
-## A excepção: o mapa
+## A exceção: o mapa
 
 Na página inicial e na de contactos há um mapa fornecido pelo Google. **Só é carregado depois de o autorizar**: enquanto não carregar no botão, nada é pedido ao Google e nenhum cookie é instalado.
 
