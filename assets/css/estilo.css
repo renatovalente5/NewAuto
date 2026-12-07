@@ -81,6 +81,8 @@
   --texto: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --foco: var(--vermelho-accao);
 }
+/* No computador em modo escuro, o «light dark» punha a barra de deslocamento escura: fica com as cores da do modo claro. */
+@media (prefers-color-scheme: dark) { :root { scrollbar-color: #c1c1c1 #fafafa; } }
 @media (max-width: 1023px) {
   :root { --h-topo: 68px; --h-topo-p: 60px; }
 }
