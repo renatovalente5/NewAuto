@@ -17,6 +17,8 @@ cd "$SITE"
 test -f index.html || { echo "::error title=Publicação::Falta o index.html em ${SITE}."; exit 1; }
 test -f 404.html   || { echo "::error title=Publicação::Falta o 404.html em ${SITE}."; exit 1; }
 rm -f .nojekyll
+# Notas de documentação que vêm com os ficheiros copiados (assets/img/marcas/FONTE.md) não se publicam.
+find . -name '*.md' -delete
 
 {
   echo "# Gerado por scripts/preparar-cloudflare.sh no CI — não editar à mão."
