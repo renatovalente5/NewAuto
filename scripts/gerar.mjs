@@ -1299,11 +1299,11 @@ function marcarDown(md) {
    site como «{{telfone}}». */
 const porIndicar = (v) => (typeof v === 'string' && v.trim() ? v.trim() : '(por indicar)');
 /* Quem recebe MESMO dados, para a política de privacidade (destinatariosHtml,
-   da biblioteca): o GitHub (alojamento), o Google (o mapa, só depois do clique)
+   da biblioteca): a Cloudflare (alojamento), o Google (o mapa, só depois do clique)
    e a Meta (o WhatsApp, por onde passam também os dois formulários, e as
    páginas de Instagram e Facebook). Nada de analytics nem de pagamentos. */
 const PRIVACIDADE = {
-  alojamento: 'github-pages',
+  alojamento: 'cloudflare',
   mapas: 'google',
   whatsapp: true,
   instagram: REDES.some((r) => r.k === 'instagram'),

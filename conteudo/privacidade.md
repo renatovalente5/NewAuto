@@ -5,7 +5,7 @@ descricao: Que dados a NewAuto trata quando o contacta, com que fundamento, dura
 
 # Política de privacidade
 
-_Última atualização: 22 de outubro de 2026_
+_Última atualização: 15 de dezembro de 2026_
 
 ## Quem trata os seus dados
 
@@ -61,6 +61,6 @@ Se entender que os seus dados não estão a ser tratados corretamente, pode recl
 
 ## Alojamento
 
-O sítio está alojado no GitHub Pages (GitHub, Inc.). O alojamento implica o processamento técnico do endereço IP nos registos do servidor, necessário para entregar as páginas e para segurança. Não temos acesso a esses registos nem os usamos para analisar visitas.
+O sítio está alojado na Cloudflare (Cloudflare, Inc.). O alojamento implica o processamento técnico do endereço IP nos registos do servidor, necessário para entregar as páginas e para segurança. Não temos acesso a esses registos nem os usamos para analisar visitas.
 
-O GitHub tem sede nos Estados Unidos, pelo que este processamento envolve uma transferência para fora do Espaço Económico Europeu. A transferência está coberta pela decisão de adequação da Comissão Europeia relativa ao **Data Privacy Framework** UE-EUA e, em complemento, pelas **cláusulas contratuais-tipo** da Comissão Europeia.
+A Cloudflare tem sede nos Estados Unidos, pelo que este processamento envolve uma transferência para fora do Espaço Económico Europeu. A transferência está coberta pela decisão de adequação da Comissão Europeia relativa ao **Data Privacy Framework** UE-EUA e, em complemento, pelas **cláusulas contratuais-tipo** da Comissão Europeia.
