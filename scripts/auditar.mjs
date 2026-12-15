@@ -30,10 +30,10 @@ const RE_TELEFONE = new RegExp(DEF.contactos.telefone.split('').join('\\s?'), 'g
    possibilidade de ser imposto pelo ambiente, que é como se constrói para o
    servidor local. Se esta linha se afastar da do gerador, a auditoria passa a
    verificar uma coisa diferente da que foi construída. */
-const PREFIXO = (process.env.BASE ?? (existsSync(join(SAIDA, 'CNAME')) ? '' : '/NewAuto')).replace(/\/$/, '');
+const PREFIXO = (process.env.BASE ?? '').replace(/\/$/, '');
 const SITE_HOST = new URL(process.env.SITE ?? (existsSync(join(SAIDA, 'CNAME'))
   ? `https://${readFileSync(join(SAIDA, 'CNAME'), 'utf8').trim()}`
-  : 'https://renatovalente5.github.io')).host;
+  : 'http://localhost:4400')).host;
 
 const EXTERNOS_OK = [
   SITE_HOST,

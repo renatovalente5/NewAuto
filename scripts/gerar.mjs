@@ -31,28 +31,25 @@ const legal = (peca, html) => `<!-- legal-comum:${peca} v${VERSAO_LEGAL} -->${ht
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 /* A pasta de saída é configurável para o build de produção poder ser verificado
-   sem destruir o build local: sem isto, correr o gerador sem `BASE=` antes de
-   publicar deixava `_site/` cheio de caminhos `/NewAuto/...` que dão 404 em
-   localhost — a página abria sem CSS nem JS e parecia vazia. */
+   sem destruir o build local. */
 const SAIDA = process.env.SAIDA ? resolve(process.env.SAIDA) : join(RAIZ, '_site');
 
 /* ONDE O SITE VAI VIVER — e porque é que isto não está escrito à mão.
 
-   Um site construído para a raiz mas servido num subdirectório fica sem CSS,
-   sem navegação e com o sitemap rejeitado pelo Google. Já aconteceu noutro
-   projecto e ninguém deu por isso durante dias.
-
-   Aqui o prefixo e o endereço canónico derivam ambos de um único facto —
-   existe ou não existe um ficheiro CNAME. Quando o stand tiver domínio,
-   escreve-se o CNAME e mais nada muda. */
+   Desde 14 dez 2026 o site vive na RAIZ de um Worker da Cloudflare (o endereço
+   está na variável SITE_URL do repositório, que o CI passa em SITE=), por isso
+   não há prefixo de caminho. Quando o stand tiver domínio, escreve-se o CNAME e
+   o endereço canónico passa a ser o do domínio (e o noindex desaparece). O que
+   o ambiente impõe (BASE=, SITE=) manda sempre: é assim que se constrói para o
+   servidor local (scripts/local.mjs). */
 const REPO = 'NewAuto';
 const DONO = 'renatovalente5';
 const dominio = existsSync(join(RAIZ, 'CNAME'))
   ? readFileSync(join(RAIZ, 'CNAME'), 'utf8').trim()
   : null;
 
-const BASE = (process.env.BASE ?? (dominio ? '' : `/${REPO}`)).replace(/\/$/, '');
-const SITE = (process.env.SITE ?? (dominio ? `https://${dominio}` : `https://${DONO}.github.io`)).replace(/\/$/, '');
+const BASE = (process.env.BASE ?? '').replace(/\/$/, '');
+const SITE = (process.env.SITE ?? (dominio ? `https://${dominio}` : 'http://localhost:4400')).replace(/\/$/, '');
 
 const u = (p) => `${BASE}/${String(p).replace(/^\//, '')}`;
 const abs = (p) => `${SITE}${u(p)}`;
@@ -464,7 +461,7 @@ function pagina({ pag = '', titulo, descricao, corpo, jsonld = [], og, classe = 
 <link rel="stylesheet" href="${versao('assets/css/estilo.css')}">
 <style>${CSS_LIVRO}</style>
 <script>${TRANSICAO}</script>
-${naoIndexar ? '<meta name="robots" content="noindex">' : ''}${dominio ? '' : '<!-- Enquanto o stand não tiver domínio, o site vive num endereço\n     provisório do GitHub. Deixá-lo indexar punha o Google a guardar o\n     endereço errado. Escrever o ficheiro CNAME faz esta linha desaparecer. -->\n<meta name="robots" content="noindex, nofollow">'}
+${naoIndexar ? '<meta name="robots" content="noindex">' : ''}${dominio ? '' : '<!-- Enquanto o stand não tiver domínio, o site vive num endereço\n     provisório da Cloudflare. Deixá-lo indexar punha o Google a guardar o\n     endereço errado. Escrever o ficheiro CNAME faz esta linha desaparecer. -->\n<meta name="robots" content="noindex, nofollow">'}
 <script type="speculationrules">{"prerender":[{"where":{"href_matches":"${BASE}/viaturas/*"},"eagerness":"moderate"}]}</script>
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>

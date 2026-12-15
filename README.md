@@ -4,7 +4,7 @@ Sítio do **NewAuto — Comércio Automóvel**, stand de automóveis usados em P
 Brandão, Santa Maria da Feira.
 
 Site estático, sem dependências, gerado por um script de Node e publicado no
-GitHub Pages, com backoffice em Pages CMS. Sem framework, sem `node_modules`,
+um Worker da Cloudflare só de ficheiros (`newauto-site`, desde 14 dez 2026), com backoffice em Pages CMS. Sem framework, sem `node_modules`,
 sem pedidos a terceiros — a página que o visitante recebe é a que está no disco.
 A Action só instala o Pillow, para as fotografias que o cliente carrega.
 
@@ -17,17 +17,15 @@ node scripts/local.mjs
 Constrói, audita e serve em <http://localhost:4400>. É o único comando de que se
 precisa para ver o site.
 
-**Não construir com `node scripts/gerar.mjs` para ver em localhost.** Sem `BASE=`
-o gerador constrói para produção, onde tudo mora em `/NewAuto/...`: servido em
-localhost, o endereço responde 200 mas o CSS, o JS e todas as ligações dão 404, e
-a página abre a branco — parece que o servidor morreu, quando o que está errado é
-o build. Foi por isto que este script existe.
+**Construir com `node scripts/gerar.mjs` sem `SITE=`** deixa os endereços canónicos em
+`http://localhost:4400`; o CI passa o endereço real (a variável `SITE_URL` do repositório).
+O site vive sempre na raiz, por isso não há prefixo de caminho.
 
 Para conferir o build de produção sem estragar o local, há a variável `SAIDA`:
 
 ```bash
 SAIDA=/tmp/prod node scripts/gerar.mjs     # produção numa pasta à parte
-SAIDA=/tmp/prod node scripts/auditar.mjs   # auditada com o prefixo de produção
+SAIDA=/tmp/prod node scripts/auditar.mjs   # auditada
 ```
 
 ## Como está organizado
@@ -127,18 +125,17 @@ se estiver visível; numa vendida não está.
 
 ## Onde o site vive
 
-O prefixo dos caminhos e o endereço canónico saem os dois de um único facto:
-existe, ou não, um ficheiro `CNAME` na raiz.
+O site vive na raiz de um Worker da Cloudflare só de ficheiros (`newauto-site`): não há prefixo
+de caminho. O endereço canónico vem da variável `SITE_URL` do repositório (passada ao gerador
+em `SITE=`); a existência de um ficheiro `CNAME` na raiz passa o site para o domínio.
 
 | | prefixo | canónicos | indexação |
 |---|---|---|---|
 | **com** `CNAME` | vazio | `https://<domínio>` | permitida |
-| **sem** `CNAME` | `/NewAuto` | `https://renatovalente5.github.io` | `noindex` |
+| **sem** `CNAME` | vazio | a variável `SITE_URL` | `noindex` |
 
-É de propósito que não há uma segunda linha para actualizar. Num projecto
-anterior o prefixo e o endereço real discordaram e o site esteve dias sem folha
-de estilo — `scripts/auditar.mjs` confirma que os dois concordam e a Action
-recusa-se a publicar se não concordarem.
+`scripts/auditar.mjs` confirma que o prefixo e o endereço do que foi construído concordam, e a
+Action recusa-se a publicar se não concordarem.
 
 O backoffice grava os caminhos das fotografias sem o prefixo (`assets/viaturas/…`),
 e o gerador junta-lho; por isso escrever o `CNAME` não obriga a mudar mais nada.

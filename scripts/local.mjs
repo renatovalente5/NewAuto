@@ -3,13 +3,8 @@
 
    Um comando:  node scripts/local.mjs        (depois abrir http://localhost:4400)
 
-   Existe por causa de um erro que já aconteceu mais do que uma vez: correr
-   `node scripts/gerar.mjs` sem `BASE=` constrói para produção, onde tudo mora em
-   `/NewAuto/...`. Servido em localhost, esse build responde 200 na página mas dá
-   404 no CSS, no JS e em todas as ligações — a página abre a branco e parece que
-   o servidor morreu, quando o que está errado é o build.
-
-   Aqui o prefixo é sempre o da raiz, por isso não há como enganar-se.
+   Constrói com o endereço canónico de localhost (SITE=) e o prefixo da raiz,
+   audita, e serve a _site/.
 
    Node sem dependências, como o resto do projecto.
    ========================================================================== */
