@@ -269,22 +269,50 @@ html.vt-nitida::view-transition-old(foto-viatura) { animation: vt-sai .18s linea
 }
 
 /* -------------------------------------------------------------- cabeçalho */
+/* O cabeçalho e o logótipo encolhem ao descer A ACOMPANHAR O DEDO (19 dez
+   2026), e não de uma vez ao passar os 90 px: a subir depressa até ao topo,
+   chegavam pequenos e só depois cresciam (o Renato: «tem de ser fluido e ir
+   direto para o sitio certo»).
+
+   A POSIÇÃO é toda do CSS, com dois `sticky` encaixados. O cabeçalho tem sempre
+   a altura grande (--h-topo) e prende-se com a diferença para a pequena (Δ)
+   fora do ecrã, por cima (`top: -Δ`): ao descer, encurta à mesma velocidade da
+   página. Lá dentro, a barra (logótipo, menu e botões) tem a altura pequena
+   (--h-topo-p), começa a Δ/2 do cimo, ao centro da altura grande, e prende-se
+   ao cimo do ecrã. O deslizar corre à parte do JavaScript: o que viesse dele
+   chegava um fotograma atrasado e saltava. Do site.js só vem o --p, de 0 no
+   topo a 1 depois de descer Δ, que faz o TAMANHO do logótipo (62 → 44; 50 → 42
+   no telemóvel), com uma transição curta (.25 s) para crescer sem salto.
+   Alturas a sério, nunca `scale()`, que desfoca. A sombra continua a entrar
+   aos 90 px (a classe topo--encolhido).
+
+   O cabeçalho fica no fluxo com a altura grande e já não empurra a página ao
+   encolher. É `flow-root` para a margem de cima da barra não sair por cima
+   dele e o empurrar. */
 .topo {
-  position: sticky; top: 0; z-index: 50;
+  --topo-max: var(--h-topo); --topo-min: var(--h-topo-p); --logo-max: 62px; --logo-min: 44px; --p: 0;
+  --delta: calc(var(--topo-max) - var(--topo-min));
+  position: sticky; top: calc(-1 * var(--delta)); z-index: 50;
+  display: flow-root; height: var(--topo-max);
   background: var(--carvao); color: var(--claro);
-  transition: box-shadow var(--t);
+  transition: box-shadow var(--t), top var(--t);
 }
 .topo--encolhido { box-shadow: 0 1px 0 rgb(255 255 255 / .06), 0 10px 30px -18px rgb(0 0 0 / .8); }
-.topo__barra { display: flex; align-items: center; gap: 1.5rem; height: var(--h-topo); transition: height var(--t); }
-/* A altura vai no próprio elemento, por selector: com a variável redefinida num
-   antepassado e `transition: height`, o Chrome deixava a altura presa. */
-.topo--encolhido .topo__barra { height: var(--h-topo-p); }
+.topo__barra { position: sticky; top: 0; display: flex; align-items: center; gap: 1.5rem; height: var(--topo-min); margin-top: calc(var(--delta) / 2); }
+/* Com o menu do telemóvel aberto, o cabeçalho volta ao tamanho grande, como
+   antes: é o espaço que o menu reserva no topo (--h-topo). A parte que estava
+   fora do ecrã desce (`top: 0`, com a transição do `top`) e o logótipo cresce;
+   o `!important` é porque o --p vem do site.js, no próprio elemento. */
+.menu-aberto .topo { top: 0; --p: 0 !important; }
 .marca { display: block; flex: none; }
-.marca img { height: 62px; width: auto; transition: height var(--t); }
-.topo--encolhido .marca img { height: 44px; }
+.marca img { height: calc(var(--logo-max) - (var(--logo-max) - var(--logo-min)) * var(--p)); width: auto; transition: height .25s ease-out; }
 @media (max-width: 1023px) {
-  .marca img { height: 50px; }
-  .topo--encolhido .marca img { height: 42px; }
+  .topo { --logo-max: 50px; --logo-min: 42px; }
+}
+/* Com «reduzir movimento», o cabeçalho e o logótipo ficam logo pequenos e não
+   mexem. Depois da regra do telemóvel, para ganhar às medidas dele. */
+@media (prefers-reduced-motion: reduce) {
+  .topo { --topo-max: var(--topo-min); --logo-max: var(--logo-min); }
 }
 .topo__nav { display: none; margin-left: auto; gap: 1.9rem; }
 .topo__link {

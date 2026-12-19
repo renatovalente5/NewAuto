@@ -21,25 +21,57 @@
   const largo = matchMedia('(min-width: 1024px)');
 
   /* ------------------------------------------------------------------------
-     1. O cabeçalho encolhe ao descer e volta a crescer no topo.
+     1. O cabeçalho encolhe ao descer e volta a crescer no topo, a acompanhar o
+        dedo (o Renato, 19 dez 2026: a subir depressa até ao topo, chegava
+        pequeno e só depois crescia — «tem de ser fluido e ir direto para o
+        sitio certo»).
 
-     Dois limiares diferentes de propósito — encolhe aos 90 px, cresce só abaixo
-     dos 30. Com um limiar único, uma página parada em cima da fronteira fica a
-     piscar, porque a própria mudança de altura mexe no scroll.
+     A posição é toda do CSS (dois `sticky`, ver o cabeçalho no estilo.css):
+     se viesse daqui, chegava um fotograma atrasada e saltava. Daqui só vem o
+     --p, de 0 a 1 enquanto se desce a diferença entre a altura grande e a
+     pequena (--topo-max e --topo-min no CSS), que faz o tamanho do logótipo.
+     Conta a partir do sítio onde o cabeçalho começa: com a faixa dos dados de
+     exemplo por cima dele, só começa a encolher depois de ela sair do ecrã.
+     As medidas leem-se ao abrir, no resize, no load e quando muda o «reduzir
+     movimento», nunca a cada fotograma; e só com o CSS carregado: medir antes
+     dele fazia o Safari calcular os estilos sem o CSS, e o logótipo animava
+     quando ele chegasse. Enquanto não houver medidas, volta a medir ao rolar.
+
+     A sombra (a classe) continua com dois limiares de propósito — entra aos
+     90 px e só sai abaixo dos 30: com um limiar único, um dedo parado em cima
+     da fronteira punha-a a piscar.
   ------------------------------------------------------------------------ */
   const topo = $('#topo');
+  const aviso = $('.aviso-demo');
+  const folhas = $$('link[rel="stylesheet"]');
+  const reduzir = matchMedia('(prefers-reduced-motion: reduce)');
   let encolhido = false;
+  let inicio = 0, encolher = 0, medido = false, pAgora = -1;
+  function medir() {
+    if (!topo || !folhas.every((l) => !!l.sheet)) return;
+    const cs = getComputedStyle(topo);
+    const max = parseFloat(cs.getPropertyValue('--topo-max'));
+    const min = parseFloat(cs.getPropertyValue('--topo-min'));
+    medido = Number.isFinite(max) && Number.isFinite(min);
+    encolher = medido ? Math.max(0, max - min) : 0;
+    inicio = aviso ? aviso.offsetHeight : 0;
+  }
   function aoRolar() {
     const y = window.scrollY;
     if (!encolhido && y > 90) { encolhido = true; topo?.classList.add('topo--encolhido'); }
     else if (encolhido && y < 30) { encolhido = false; topo?.classList.remove('topo--encolhido'); }
+    if (!medido) medir();
+    if (!medido) return;
+    // sem diferença entre as alturas («reduzir movimento») fica logo pequeno
+    const p = encolher ? Math.round(Math.min(1, Math.max(0, (y - inicio) / encolher)) * 1000) / 1000 : 1;
+    if (p !== pAgora) { pAgora = p; topo.style.setProperty('--p', String(p)); }
   }
-  let agendado = false;
-  addEventListener('scroll', () => {
-    if (agendado) return;
-    agendado = true;
-    requestAnimationFrame(() => { agendado = false; aoRolar(); });
-  }, { passive: true });
+  const remedir = () => { medido = false; aoRolar(); };
+  addEventListener('scroll', aoRolar, { passive: true });
+  addEventListener('resize', remedir, { passive: true });
+  addEventListener('load', remedir);
+  folhas.forEach((l) => l.addEventListener('load', remedir));
+  reduzir.addEventListener?.('change', remedir);
   aoRolar();
 
   /* ------------------------------------------------------------------------
@@ -62,7 +94,8 @@
       btnMenu.setAttribute('aria-expanded', 'true');
       btnMenu.setAttribute('aria-label', 'Fechar menu');
       /* O cabeçalho volta ao tamanho grande: é o espaço que o menu reserva no
-         topo, e assim o botão de fechar cai onde estava o de abrir. */
+         topo, e assim o botão de fechar cai onde estava o de abrir. O tamanho
+         é do CSS (`.menu-aberto .topo`); aqui sai a sombra. */
       topo?.classList.remove('topo--encolhido');
       focaveis()[0]?.focus();
     }
