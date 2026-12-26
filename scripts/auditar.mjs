@@ -14,6 +14,7 @@ import { nifValido } from '../.github/regras.mjs';
 /* A guarda da identificação da biblioteca legal-comum (instalada em
    ./legal-comum; não se edita aqui). */
 import { verificarIdentificacao } from '../legal-comum/index.mjs';
+import { conferirAssinatura } from './assinatura-r-digital.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SAIDA = process.env.SAIDA ? resolve(process.env.SAIDA) : join(RAIZ, '_site');
@@ -41,6 +42,7 @@ const EXTERNOS_OK = [
   'www.livroreclamacoes.pt',
   'www.google.com', 'maps.app.goo.gl', 'policies.google.com',
   'www.cnpd.pt', 'www.cicap.pt', 'www.consumidor.gov.pt',
+  'r-digital.pt',   // a faixa do fim do rodapé
   'www.instagram.com', 'www.facebook.com',
   'app.pagescms.org',
 ];
@@ -181,6 +183,7 @@ for (const f of paginas) {
   for (const t of ['Livro de Reclamações', 'Política de privacidade', 'Termos e condições', 'Gestão']) {
     if (!h.includes(t)) mal(n, `o rodapé não tem a ligação "${t}"`);
   }
+  for (const e of conferirAssinatura(h)) mal(n, e);
   /* Proibido em todo o site: a garantia de 12 meses para usados foi revogada a
      01-01-2022 e o que o site disser vincula o vendedor (DL 84/2021 art. 43.º). */
   if (/garantia\s+(de\s+)?12\s*meses/i.test(h)) {

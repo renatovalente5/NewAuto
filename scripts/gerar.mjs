@@ -24,6 +24,7 @@ import { notaDaChamada, NOTAS_DA_CHAMADA, urlHttps, tituloDe, slugDoFicheiro, se
    do Livro de Reclamações e a lista de quem recebe dados, para a política de
    privacidade. Vieram com o grupo 1 da auditoria legal de out 2026. */
 import { VERSAO as VERSAO_LEGAL, livroReclamacoes, livroCss, destinatariosHtml, frasesPrivacidade } from '../legal-comum/index.mjs';
+import { assinatura as assinaturaRDigital } from './assinatura-r-digital.mjs';
 
 /* Cada peça da biblioteca sai entre marcadores, como o CLI dela faz: é por eles
    que o verificar-versoes.mjs vê que versão está no ar. */
@@ -401,6 +402,7 @@ function rodape() {
       </ul>
     </div>
   </div>
+  ${assinaturaRDigital({ tom: 'escuro' })}
 </footer>`;
 }
 
