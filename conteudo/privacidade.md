@@ -5,7 +5,7 @@ descricao: Que dados a NewAuto trata quando o contacta, com que fundamento, dura
 
 # Política de privacidade
 
-_Última atualização: 15 de dezembro de 2026_
+_Última atualização: 26 de dezembro de 2026_
 
 ## Quem trata os seus dados
 
@@ -25,7 +25,7 @@ Não usamos análise de tráfego, não temos publicidade, não integramos redes 
 
 «Tens um carro para dar na troca?» (marca, modelo, ano e quilómetros) e «Não encontras o que procuras?» (o carro e o orçamento) **não enviam nada para nós nem para nenhum servidor**: compõem uma mensagem e abrem o WhatsApp no seu aparelho. Só nos chega o que decidir enviar, e a conversa passa pelos servidores da Meta.
 
-Usamos esses dados só para lhe responder — com uma proposta de retoma ou com viaturas que procuremos para si. A base legal é a **execução de diligências pré-contratuais a seu pedido** (artigo 6.º, n.º 1, alínea b) do RGPD), e guardamo-los até 1 ano, se não derem origem a compra.
+Usamos esses dados só para lhe responder — com uma proposta de retoma ou com viaturas que procuremos para si. A base legal é a **execução de diligências pré-contratuais a seu pedido** (artigo 6.º, n.º 1, alínea b) do RGPD), e guardamo-los enquanto fizerem falta para lhe responder.
 
 ## Quando nos contacta
 
@@ -39,7 +39,7 @@ O **WhatsApp** é um serviço da Meta. Se optar por falar connosco por aí, a co
 
 ## Durante quanto tempo
 
-- Contactos que não deram origem a compra: até 1 ano.
+- Contactos que não deram origem a compra: enquanto fizerem falta para responder.
 - Documentos de venda e faturação: 10 anos, por imposição fiscal.
 - Documentação de garantia: durante o prazo de garantia e mais 3 anos.
 
